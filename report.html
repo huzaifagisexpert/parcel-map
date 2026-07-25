@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Parcel IQ — Report</title>
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="report-body">
+
+<div id="reportToolbar">
+  <a href="index.html">&larr; Back to map</a>
+  <div style="display:flex; gap:10px;">
+    <button id="printBtn" class="btn-primary" type="button">Print / Save PDF</button>
+  </div>
+</div>
+
+<div id="reportSheet">
+
+  <h1 class="report-title">PARCEL REPORT</h1>
+  <p class="report-subtitle">AI-Driven Parcel Intelligence</p>
+
+  <div class="address-block">
+    <div class="label">PARCEL</div>
+    <div class="apn" id="r-apn">APN —</div>
+    <div class="addr" id="r-addr">—</div>
+  </div>
+
+  <div class="section-title">PARCEL SUMMARY</div>
+  <table class="field-table" id="summaryTable">
+    <!-- filled by report.js -->
+  </table>
+
+  <div class="map-caption">PARCEL LOCATION MAP — STREET</div>
+  <div class="map-frame" id="mapFrameStreet">
+    <span class="placeholder">Rendering…</span>
+  </div>
+
+  <div class="map-caption">PARCEL LOCATION MAP — SATELLITE</div>
+  <div class="map-frame" id="mapFrameSat">
+    <span class="placeholder">Rendering…</span>
+  </div>
+
+</div>
+
+<script src="js/report.js"></script>
+</body>
+</html>

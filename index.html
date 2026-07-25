@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Parcel IQ</title>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin="" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<div id="app">
+
+  <header id="topbar">
+    <div class="brand">Parcel IQ</div>
+    <div class="topbar-actions">
+      <div class="search-wrap">
+        <input id="searchBox" type="text" placeholder="Search APN or address…" />
+        <button id="searchBtn" class="icon-btn-inline" type="button" aria-label="Search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="map"></div>
+
+  <!-- Slide-up panel shown once a parcel is clicked -->
+  <aside id="parcelPanel" class="hidden">
+    <button id="closePanel" class="icon-btn" aria-label="Close">&times;</button>
+
+    <div class="panel-header">
+      <span class="panel-apn" id="p-apn">—</span>
+      <span class="panel-address" id="p-address">—</span>
+    </div>
+
+    <dl class="panel-grid">
+      <div><dt>Use</dt><dd id="p-use">—</dd></div>
+      <div><dt>Land size</dt><dd id="p-land">—</dd></div>
+      <div><dt>Beds / Baths</dt><dd id="p-bedbath">—</dd></div>
+      <div><dt>Building size</dt><dd id="p-bldsize">—</dd></div>
+      <div><dt>Year built</dt><dd id="p-year">—</dd></div>
+      <div><dt>Total value</dt><dd id="p-value">—</dd></div>
+    </dl>
+
+    <button id="generateReportBtn" class="btn-primary">Generate Report</button>
+  </aside>
+
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+        crossorigin=""></script>
+<script src="https://unpkg.com/esri-leaflet@3.0.12/dist/esri-leaflet.js"></script>
+<script src="js/map-app.js"></script>
+</body>
+</html>
